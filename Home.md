@@ -1,11 +1,11 @@
-Clase 1:
+## Clase 1:
 
 Presentación de la materia
 Rubrica
 Dinámica de clase
 
 
-Clase 2:
+## Clase 2:
 
 Hardware y software (El hardware es la parte física de un sistema informático. El software es el conjunto de programas y datos informáticos.)
 
@@ -20,7 +20,7 @@ Muestra de la raspberry pi, sniffercat, huntercat
 
 Definición de lo que es una computadora: Es una maquina que es programable para ejecutar una serie de comandos para procesar los datos.
 
-Sesión 3:
+## Clase 3:
 
 Sistema numérico binario: Pueden ser números o palabras codificadas para que la computadora las interprete.
 
@@ -33,7 +33,7 @@ Conversión decimal a binario: El método es similar al anterior, solo que empie
 ¿Qué es una palabra en el CPU?: Es una cadena finita de bits y el número de bits se define por el tamaño de la palabra.
 
 
-Clase 4:
+## Clase 4:
 
 Introducción rápida a Python.
 
@@ -48,7 +48,7 @@ Funciones
 Lenguajes de programación compilados e interpretados
 
 
-Clase 5:
+## Clase 5:
 
 Repaso de conversión de decimal a binario, con método de cociente y residuo.
 
@@ -112,7 +112,7 @@ V | V | F
 </html>
 
 
-Clase 6:
+## Clase 6:
 
 <html>
 <body>
