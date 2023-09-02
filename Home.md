@@ -46,3 +46,67 @@ Manejo de datos
 Funciones
 
 Lenguajes de programación compilados e interpretados
+
+
+Clase 5:
+
+Repaso de conversión de decimal a binario, con método de cociente y residuo.
+
+Hardcode: Cuando encuentras una variable con un numero fijo, se dice que es harcodeado.
+
+Scrypt: En lenguaje de programación (interpretado), conjunto de instrucciones que se van a pasar a la computadora.
+
+Estructuras de control de flujo (ambas son condiciones): for, while
+
+Código que hicimos en clase:
+
+decimal = int(input())
+resultado = ""
+cociente = decimal
+while cociente != 1:
+    residuo = cociente % 2
+    cociente = cociente // 2
+    resultado = resultado + str(residuo)
+resultado = resultado + str(cociente)
+resultado = resultado[::-1]
+print(resultado)
+
+Algebra Booleana: Es una rama especial del álgebra que se usa principalmente en electrónica digital. El álgebra booleana fue inventada en el año 1854 por el matemático inglés George Boole. Este es un método para simplificar los circuitos lógicos (o a veces llamados circuitos de conmutación lógica) en electrónica digital.
+
+Operadores Lógicos:
+
+AND Empleado para asociar dos términos o frases, validando que ambos valores booleanos sean verdaderos.
+
+OR Asocia dos términos o frases, validando que al menos uno de los dos valores sea verdadero.
+
+<html>
+<body>
+<!--StartFragment-->
+
+Operandos |   | AND | OR
+-- | -- | -- | --
+V | V | V | V
+V | F | F | V
+F | V | F | V
+F | F | F | F
+
+<!--EndFragment-->
+</body>
+</html>
+
+V = Verdadero, F = Falso
+
+<html>
+<body>
+<!--StartFragment--><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(230, 237, 243); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><strong style="box-sizing: border-box; font-weight: var(--base-text-weight-semibold, 600);">XOR</strong><span> </span>La compuerta XOR, también conocida como "OR exclusiva", es una compuerta lógica que tiene dos entradas y una salida. Su función es generar una salida alta (1) cuando las entradas son diferentes, y una salida baja (0) cuando las entradas son iguales.</li></ul>
+
+  |   | XOR
+-- | -- | --
+F | F | F
+F | V | V
+V | F | V
+V | V | F
+
+<!--EndFragment-->
+</body>
+</html>
