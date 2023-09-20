@@ -163,7 +163,8 @@ Operador OR: Al igual que en el caso del AND, cada puerta tiene dos entradas y u
 
 Operador NOT: Cuenta con una puerta que tiene una sola entrada y una salida que es la inversión de la entrada.
 
-Clase 7## 
+
+## Clase 7 
 
 <html>
 <body>
@@ -183,3 +184,34 @@ A | B | C | A + B | (A+B)C | AB | ABC | S
 <ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(230, 237, 243); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">Se realizo el<span> </span><strong style="box-sizing: border-box; font-weight: var(--base-text-weight-semibold, 600);">circuito</strong><span> </span>completo de la expresión<span> </span><kbd style="box-sizing: border-box; font: 11px / 10px ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; display: inline-block; padding: 3px 5px; color: var(--fgColor-default, var(--color-fg-default)); vertical-align: middle; background-color: var(--bgColor-muted, var(--color-canvas-subtle)); border-top-color: ; border-top-style: ; border-top-width: ; border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-style: ; border-bottom-width: ; border-left-color: ; border-left-style: ; border-left-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-bottom-color: var(--borderColor-neutral-muted, var(--color-neutral-muted)); border-radius: 6px; box-shadow: inset 0 -1px 0 var(--borderColor-neutral-muted, var(--color-neutral-muted));">A+B+CD</kbd><span> </span><em style="box-sizing: border-box;">(cuenta con línea recta arriba)</em><span> </span>, apunte en la libreta.</p></li></ul><!--EndFragment-->
 </body>
 </html>
+
+
+## Clase 8
+
+Repaso general de la tarea de la anterior clase
+
+Lectura de los flyers de Github
+
+El componente 7485 permite introducir 4 dígitos
+
+Tarea para la próxima clase: Sumador de 4 bits (dígitos) en el protoboard, con compuertas lógicas básicas.
+
+
+## Clase 9
+
+Se realizo un Kahoot con fines de hacer una evaluación al grupo
+
+
+## Clase 10
+
+No hubo clases porque el profe estaba malito
+
+
+## Clase 11
+
+En clase, el profesor trajo 2 protoboards físicas para trabajar en grupo, se observaron y ambos LEDS prendieron.
+
+
+## Clase 12
+
+Hubo evaluación del parcial en un kahoot
