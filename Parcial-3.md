@@ -18,4 +18,4 @@ https://www.onlinegdb.com/AAa54bpwf
 
 ### DOCUMENTACIÓN: 
 
-https://docs.google.com/document/d/1MStH6WUtGh5uluygeVfB3yefm3HTTBNywa8ZjpL16Hg/edit?usp=sharing
+[CARRO ARDUINO PROYECTO.pdf](https://github.com/482838/PortafolioDeTareas/files/13516374/CARRO.ARDUINO.PROYECTO.pdf)
